@@ -1,4 +1,4 @@
-# Question-1
+# Question-4
 Minimum = lambda A,B: (A > B) == 0
 
 def main():
