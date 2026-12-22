@@ -1,4 +1,4 @@
-# Question-1
+# Question-3
 Maximum = lambda A,B: (A < B) == 0
 
 def main():
