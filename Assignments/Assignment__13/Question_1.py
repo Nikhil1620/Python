@@ -11,7 +11,7 @@ def main():
 
     Result = Area(Length,Width)
 
-    print("The area of the circle is :",Result,"sq. unit")
+    print("The area of the rectangle is :",Result,"sq. unit")
 
 if __name__ == "__main__":
     main()
