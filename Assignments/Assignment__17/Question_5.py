@@ -1,0 +1,20 @@
+
+def FactorAddition(A):
+    Ans = 0
+
+    for i in range(1,A):
+        if A % i == 0:
+            Ans = Ans + i 
+
+    return Ans
+        
+
+def main():
+    No = int(input('Enter a value: '))
+
+    Result = FactorAddition(No)
+
+    print("Factorial is :",Result)
+
+if __name__ == "__main__":
+    main()
